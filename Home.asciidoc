@@ -1,1 +1,3 @@
 Welcome to the https://github.com/Cristie/pages[pages] Wiki.
+
+https://guides.github.com/features/pages/[Getting Started with GitHub Pages]
